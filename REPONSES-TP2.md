@@ -1,5 +1,5 @@
 # TP 2 — Réponses aux questions & Preuves
-**Étudiant :** Nico Chlebik  
+**Étudiant :** Nicolas Chlebowski  
 **Formation :** EFFICOM TECH 5 — Module Kubernetes & GitOps  
 **Dépôt GitOps :** [https://github.com/NicoChlebo/staybook-gitops](https://github.com/NicoChlebo/staybook-gitops)  
 **Dépôt Sources :** [https://github.com/NicoChlebo/staybook-src](https://github.com/NicoChlebo/staybook-src)  

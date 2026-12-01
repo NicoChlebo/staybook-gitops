@@ -1,6 +1,6 @@
 # TP 3 — StayBook sécurisé : DevSecOps avec Trivy, Kyverno et Argo CD
 
-**Étudiant :** Nico Chlebik  
+**Étudiant :** Nicolas Chlebowski  
 **Formation :** EFFICOM TECH 5 — Module Kubernetes · GitOps avec Argo CD  
 **Dépôt GitOps :** `https://github.com/NicoChlebo/staybook-gitops`  
 **Dépôt Sources :** `https://github.com/NicoChlebo/staybook-src`  
