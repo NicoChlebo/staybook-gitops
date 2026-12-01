@@ -9,4 +9,4 @@ resources:
 images:
 - name: staybook-front
   newName: ghcr.io/nicochlebo/staybook-front
-  newTag: sha-da3e377
+  newTag: sha-bf1f477
